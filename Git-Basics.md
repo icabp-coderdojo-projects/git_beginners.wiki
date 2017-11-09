@@ -78,7 +78,7 @@ Changes not staged for commit:
   (use "git add <file>..." to update what will be committed)
   (use "git checkout -- <file>..." to discard changes in working directory)
 
-        modified:   Development/Git/Git_and_Github_Livelessons_Workshop/02_GettingStarted_with_git.md
+        modified:   cmurphy/Git/Git_and_Github_Lessons/02_GettingStarted_with_git.md
 
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
