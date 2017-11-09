@@ -5,6 +5,8 @@
 - Made by Linus Torvalds.
 - What the linux project uses!
 
+Lesson 0.1 Installing Git
+
 # Lesson 1: Configuring Git
 
 ## 1.1 Three levels of configuration
