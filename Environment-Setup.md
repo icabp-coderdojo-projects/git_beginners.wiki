@@ -17,3 +17,15 @@
     ```
     $ npm i -g gulp-cli
     ```
+
+### Linux
+
+1.  To get things rolling:  
+    ```$ sudo apt-get install nodejs npm```
+
+    If you need to manage multiple node versions at the same time, check out nvm.
+
+2. Install globally the Gulp CLI package
+    ```
+    $ npm i -g gulp-cli
+    ```
