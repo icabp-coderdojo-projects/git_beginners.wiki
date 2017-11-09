@@ -240,6 +240,7 @@ $ git commit -m "Added home page"
 ## 3.2 Uploading your repo to GitHub
 
 ### Create a new repository on the command line
+* https://github.com/ibm-cork-coderdojo-projects/git_beginners.git
 
 ```
 echo "# web1" >> README.md
