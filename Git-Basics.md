@@ -234,8 +234,20 @@ $ git commit -m "Added home page"
 
 # Lesson 3: Getting Started with GitHub
 
+## Clone the Repo
+
+```
+git clone git@github.com:ibm-cork-coderdojo-projects/git_beginners.git
+cd git_beginners
+echo " # cmurphy : member" >> README.md
+git add README.md
+git status
+git commit -m "first commit"
+git push -u origin master
+```
+
 ## 3.1 Creating a repository in GitHub
-- https://github.com/ibm-cork-coderdojo-projects/git_beginners.git
+- https://github.com/ibm-cork-coderdojo-projects/git_beginners_2.git
 
 ## 3.2 Uploading your repo to GitHub
 
@@ -246,14 +258,14 @@ echo "# web1" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
-git remote add origin https://github.com/cmurphy/web1.git
+git remote add origin https://github.com/ibm-cork-coderdojo-projects/git_beginners_2.git
 git push -u origin master
 ```
 
 ### Push an existing repository from the command line
 
 ```
-git remote add origin https://github.com/cmurphy/web1.git
+git remote add origin  https://github.com/ibm-cork-coderdojo-projects/git_beginners_2.git
 git push -u origin master
 ```
 
