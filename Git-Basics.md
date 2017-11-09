@@ -235,12 +235,11 @@ $ git commit -m "Added home page"
 # Lesson 3: Getting Started with GitHub
 
 ## 3.1 Creating a repository in GitHub
-- https://github.com/cmurphy/web1
+- https://github.com/ibm-cork-coderdojo-projects/git_beginners.git
 
 ## 3.2 Uploading your repo to GitHub
 
 ### Create a new repository on the command line
-* https://github.com/ibm-cork-coderdojo-projects/git_beginners.git
 
 ```
 echo "# web1" >> README.md
