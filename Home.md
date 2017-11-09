@@ -5,12 +5,13 @@ Welcome to the git_beginners wiki!
 * [Adding a new SSH Key to your Github account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
 ## Setup and Running 
-
+* [Environment Setup](https://github.com/ibm-cork-coderdojo-projects/git_beginners/wiki/Environment-Setup)
 
 ## Technology
 * Nodejs v8
 * Angularjs 4.0
-
+* Expressjs
+* Cloudant
 
 ## Cloudant
 
