@@ -1,12 +1,13 @@
 
+# Lesson 0 Installing Git
+
+* [Installing Git for Windows, Linux and Mac](https://docs.gitlab.com/ce/articles/how_to_install_git/index.html#installing-git-on-windows-from-the-git-website)
+
 # Lesson 0: What is git
 
 - Distributed source version control
 - Made by Linus Torvalds.
 - What the linux project uses!
-
-# Lesson 0.1 Installing Git
-* [Installing Git for Windows, Linux and Mac](https://docs.gitlab.com/ce/articles/how_to_install_git/index.html#installing-git-on-windows-from-the-git-website)
 
 # Lesson 1: Configuring Git
 
