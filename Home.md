@@ -10,7 +10,7 @@ Welcome to the git_beginners wiki!
 
 ## Technology
 * Nodejs v8 and npm (npm is installed with nodejs)
-* Angularjs 4.0
+* Angularjs 4.0 (Create a TestApp project)
 * Expressjs
 * Cloudant
 
