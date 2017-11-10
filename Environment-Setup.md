@@ -30,7 +30,7 @@
     $ npm i -g gulp-cli
     ```
 
-## Create a fresh Angularjs 4.0 Project
+## Create a fresh Angularjs 4.0 project
 
 ### Windows
 
