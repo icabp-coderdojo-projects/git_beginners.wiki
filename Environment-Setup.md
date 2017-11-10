@@ -55,3 +55,6 @@
 2. Go to https://localhost:4200/ with your browser and ensure that you have accepted the certificate that it is asking for.
 
 3. Now if you have a look at the source code of the default application, you can see that you have a index.html page where you have the loaded the app-root component. By default the application has only the app-root component which is defined inside the src/app folder
+
+## Issue with nodejs
+https://nodejs.org/en/download/package-manager/
