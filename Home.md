@@ -16,7 +16,7 @@ Welcome to the git_beginners wiki!
 
 ## Tutorials
 
-* [Angularjs 4.0: "Tour of Heroes" app] (https://github.com/ibm-cork-coderdojo-projects/git_beginners/wiki/Angular-Tutorial:-Tour-of-Heroes)
+* [Angularjs 4.0: "Tour of Heroes" app](https://github.com/ibm-cork-coderdojo-projects/git_beginners/wiki/Angular-Tutorial:-Tour-of-Heroes)
 
 ## Cloudant
 
