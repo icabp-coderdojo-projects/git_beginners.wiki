@@ -27,14 +27,14 @@ export class HeroesComponent implements OnInit {
 
 In this subsection, you are asked to: Open the `AppModule` class, import the `HeroService`, and add it to the `@NgModule.providers` array.
 
-src/app/app.module.ts (providers)
+src/app/app.module.ts (providers):
 ```
 providers: [ HeroService, MessageService ],
 ```
 
 Note, that `MessageService` is here in the `providers` list. If you try and run the application at this point, it will crash with an error. This is because you have not yet created the `MessageService`. Instead, the `providers` list should simply look like this:
 
-src/app/app.module.ts (providers)
+src/app/app.module.ts (providers):
 ```
 providers: [ HeroService ],
 ```
@@ -65,7 +65,7 @@ HttpClientInMemoryWebApiModule.forRoot(
 )
 ```
 
-I got a little confused here, ant tried to `import { HttpClient } from '@angular/common/http'`, but this is not correct, even though it shows no error. You need to import `HttpClientModule from @angular/common/http`. The imports section of the code should contain these new additional imports as a result of walking through this subsection (leaving out here all the other previous imports from the extract below!):
+I got a little confused here, and tried to `import { HttpClient } from '@angular/common/http'`, but this is not correct, even though it shows no error. You need to import `HttpClientModule from @angular/common/http`. The imports section of the code should contain these new additional imports as a result of walking through this subsection (leaving out here all the other previous imports from the extract below!):
 
 src/app/app.module.ts:
 ```
@@ -102,11 +102,11 @@ Furthermore, when you are done with the above, the `@NgModule` block should look
 
 ### _handleError_ 
 
-The big block of code in this section (`handleError<T>()` function) should go inside the `HeroService` class in `hero.service.ts`.
+The big block of code in this subsection (`handleError<T>()` function/method) should go inside the `HeroService` class in `hero.service.ts`.
 
 ### Chaining RxJS operators
 
-The big block of `searchTerms.pipe()` code in this subsection, must go inside the `HeroSearchComponent` class in `hero-search.component.ts`. The class inside this file will look like this:
+The big block of `searchTerms.pipe()` code in this subsection, must go inside the `HeroSearchComponent` class in `hero-search.component.ts`, specifically inside the `ngOnInit()` function/method. The class inside this file will look like this:
 
 ```
 export class HeroSearchComponent implements OnInit {
