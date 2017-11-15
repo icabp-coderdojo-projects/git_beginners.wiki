@@ -55,7 +55,7 @@ const routes: Routes = [
 ];
 ```
 
-Just note that here, you are defining a `constant` variable called `routes`. Unlike other variables/properties you have created in the tutorial up until now, a constant variable cannot be created inside a class - you can see above that it appears right under the list of `import` statements. You can then _use_ it inside the class.
+Just note that here, you are defining a _constant_ property called `routes`. Unlike other properties you have created in the tutorial up until now, a constant cannot be created inside a class - you can see above that it appears right under the list of `import` statements. You can then _use_ it inside the class.
 
 ## 8. HTTP
 
