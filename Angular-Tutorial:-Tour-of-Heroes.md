@@ -40,6 +40,23 @@ providers: [ HeroService ],
 ```
 Once you create the `MessageService` later in the tutorial, come back here and add it to the `providers` list.
 
+## 7. Routing
+
+### Add routes
+
+In this subsection, you are asked to: Then define an array of routes with a single route to that component.
+
+app-routing.module.ts:
+```
+import { HeroesComponent }      from './heroes/heroes.component';
+
+const routes: Routes = [
+  { path: 'heroes', component: HeroesComponent }
+];
+```
+
+Just note that here, you are defining a `constant` variable called `routes`. Unlike other variables/properties you have created in the tutorial up until now, a constant variable cannot be created inside a class - you can see above that it appears right under the list of `import` statements. You can then _use_ it inside the class.
+
 ## 8. HTTP
 
 ### Simulate a data server
