@@ -6,6 +6,10 @@ Find the tutorial at https://angular.io/tutorial - It is divided up into 8 parts
 
 There were a few typographical errors and unclear items that I found while running through the tutorial, and to help you along, these are now documented below. Make sure you look at the sections below for the corresponding part you are working on, so as to not run into anything that will trip you up!
 
+**Note:** To install the Angular CLI tool, you first install Node.js, and then running the following command in a command line/terminal window:
+
+`npm install -g @angular/cli`
+
 ## 3. The Hero Editor
 
 ### Add a hero property
